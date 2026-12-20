@@ -28,6 +28,7 @@
   .map th,.map td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
   .map th{font:700 12px Inter;letter-spacing:1px;text-transform:uppercase;color:var(--ink-2)}
   .map td:first-child{white-space:nowrap;font-weight:700;color:var(--teal-800)}
+  @media (max-width:640px){.map td:first-child{white-space:normal;width:38%}}
   .opt{border:1px dashed var(--teal);border-radius:10px;padding:14px 16px;margin:12px 0;background:var(--teal-100)}
   .opt::before{content:"BLOQUE OPCIONAL";display:block;font:700 11px Inter;letter-spacing:1.4px;color:var(--teal-800);margin-bottom:6px}
   .tally{display:flex;gap:10px;flex-wrap:wrap;font:600 13px Inter;color:var(--ink-2);margin-top:8px}
@@ -39,11 +40,11 @@
 <div class="doc">
   <span class="eyebrow">Maestría Social · Coach Social</span>
   <h1 style="margin-top:14px">Guion del VSL · 6 minutos</h1>
-  <p class="muted">Propuesta de Reflex. Un solo cuerpo, dos aperturas intercambiables (una por variante de landing). Ritmo de lectura: 150 palabras por minuto, más pausado que el video actual, que va a 162.</p>
+  <p class="muted">Propuesta de Reflex, versión 2 con la devolución de Matías. Un solo cuerpo y tres aperturas intercambiables, una por variante de landing. Ritmo de lectura: 150 palabras por minuto, más pausado que el video actual, que va a 162. Tuteo, español neutro, tono de nota de voz.</p>
   <div class="num" style="grid-template-columns:repeat(3,1fr)">
-    <div><b>5:35</b><span>duración estimada con pausas y clips</span></div>
-    <div><b>760</b><span>palabras habladas</span></div>
-    <div><b>−32%</b><span>más corto que el video actual</span></div>
+    <div><b>5:56</b><span>duración estimada con pausas y clips</span></div>
+    <div><b>801</b><span>palabras habladas (con la apertura A)</span></div>
+    <div><b>−27%</b><span>más corto que el video actual</span></div>
   </div>
 
   <!-- ============================================================ -->
@@ -58,20 +59,19 @@
 
   <h3>Lo que conserva el guion nuevo</h3>
   <ul>
-    <li><b>Los 4 estilos de carisma.</b> Es el mejor momento del video actual y el que más diferencia a Matías. En el nuevo aparece antes y se convierte en el gancho de la llamada.</li>
-    <li><b>La garantía.</b> Hoy se promete por contrato y responde de frente una de las objeciones más fuertes. La mantenemos, con la redacción exacta del contrato.</li>
-    <li><b>Los casos con nombre.</b> Pasan de una lista de nombres a resultados concretos con cargo, que es lo que hace que el prospecto se identifique.</li>
-    <li><b>La idea de tribu.</b> Queda dentro de la tercera fase, como consecuencia y no como concepto suelto.</li>
+    <li><b>Los 4 estilos de carisma.</b> Aparecen dentro de la fase de Carisma del método, como contenido del programa. Ya no son la promesa de la llamada, porque el test y la clase de los estilos ya se entregan gratis por palabra clave.</li>
+    <li><b>La garantía.</b> Responde de frente una de las objeciones más fuertes. Va como compromiso de acompañamiento, por escrito y sin devolución de dinero.</li>
+    <li><b>Los casos con nombre.</b> Pasan de una lista de nombres a resultados concretos con cargo, empezando por gerentes, directores y dueños de negocio.</li>
   </ul>
 
   <h3>Lo que cambia</h3>
   <table class="map">
     <tr><th>Hoy</th><th>En el guion nuevo</th></tr>
-    <tr><td>Abre con “imagina cómo sería tu vida…”</td><td>Abre nombrando a quién le habla y qué le está pasando esta semana. Lo aspiracional no califica: cualquiera se queda o cualquiera se va.</td></tr>
-    <tr><td>Nunca nombra al cliente ideal</td><td>Jefes, gerentes y perfiles técnicos en cargos de liderazgo, dicho en los primeros 15 segundos.</td></tr>
-    <tr><td>El villano es “no saber aplicar la información”</td><td>El villano es la brecha de presencia, y se muestra con una escena concreta de reunión.</td></tr>
+    <tr><td>Abre con “imagina cómo sería tu vida…”</td><td>Abre con una escena y nombrando el cargo: jefe, gerente, director o dueño de negocio, en la primera frase.</td></tr>
+    <tr><td>Nunca nombra al cliente ideal</td><td>El cargo aparece en los primeros 10 segundos y vuelve en el cierre.</td></tr>
+    <tr><td>El villano es “no saber aplicar la información”</td><td>El villano es la brecha de visibilidad (visible en resultados, invisible en las decisiones), contada con tres escenas: el café antes de la reunión, el comité y el propio equipo.</td></tr>
     <tr><td>No responde ninguna objeción</td><td>Tiempo, modalidad online y urgencia se responden en 30 segundos, antes del cierre.</td></tr>
-    <tr><td>No hay costo de esperar</td><td>Aparece en el cierre: cada reunión en la que no hablas confirma cómo te ven hoy.</td></tr>
+    <tr><td>No hay costo de esperar</td><td>Aparece en el cierre, y no solo para la persona: también lo paga su equipo o su negocio.</td></tr>
     <tr><td>Dice “no es un webinar de una hora”</td><td>No hace falta defenderse del formato: 6 minutos reales lo demuestran solos.</td></tr>
   </table>
 
@@ -79,83 +79,92 @@
   <ul>
     <li>Matías a cámara, plano medio, fondo limpio. Cambio visual cada 12–20 segundos: zoom, corte, texto o clip de testimonio.</li>
     <li>Subtítulos quemados siempre, con las frases clave en Bebas Neue amarillo sobre teal.</li>
-    <li>Los dos hooks se graban el mismo día y con el mismo plano: solo cambian los primeros 30 segundos.</li>
-    <li>El botón de la landing aparece en el minuto 4:05, cuando arranca el bloque del programa.</li>
-    <li>Si un bloque se estira, se recorta el de prueba (bloque 5): es el único que tolera perder frases sin romper la lógica.</li>
+    <li>Las tres aperturas se graban el mismo día y con el mismo plano: solo cambian los primeros 25–30 segundos.</li>
+    <li>Las recreaciones del bloque 3 necesitan al menos una protagonista mujer (la escena del comité).</li>
+    <li>El botón de la landing aparece en el minuto 4:18, cuando arranca el bloque del programa.</li>
+    <li>Si un bloque se estira, se recorta el de prueba (bloque 6): es el único que tolera perder frases sin romper la lógica.</li>
   </ul>
 
   <!-- ============================================================ -->
-  <h2>1A · Hook “El ascenso”</h2>
-  <p class="muted">Para la Variante A. <span class="tally"><span>0:00 – 0:29</span><span>72 palabras</span></span></p>
-  <p class="say">Si te ascendieron en los últimos meses, o estás por asumir un cargo de liderazgo, y sientes que en las reuniones importantes no te expresas al nivel de lo que realmente sabes… dame seis minutos.</p>
-  <div class="vis">Texto: “¿TE ASCENDIERON HACE POCO?”</div>
+  <h2>1A · Apertura “El ascenso”</h2>
+  <p class="muted">Para la Variante A. <span class="tally"><span>0:00 – 0:30</span><span>70 palabras</span></span></p>
+  <p class="say">Si eres jefe, gerente o director —recién ascendido, por asumir el cargo o con años en él— y sientes que en las reuniones importantes no transmites lo que realmente sabes… dame seis minutos.</p>
+  <div class="vis">Texto: “¿JEFE, GERENTE O DIRECTOR?”</div>
   <p class="say">Porque hay algo que nadie te dice cuando te ascienden: <em>te dieron el cargo por lo que sabes hacer, pero desde ahora te van a evaluar por cómo lo comunicas.</em> Y nadie te entrenó para esa parte.</p>
 
-  <h2>1B · Hook “No es oratoria”</h2>
-  <p class="muted">Para la Variante B. <span class="tally"><span>0:00 – 0:26</span><span>65 palabras</span></span></p>
-  <p class="say">Si eres analítico, técnico o introvertido, y alguna vez te dijeron <em>“eres muy bueno en lo tuyo, pero te falta comunicar mejor”</em>… déjame ahorrarte tiempo y dinero: un curso de oratoria no va a resolver eso.</p>
+  <h2>1B · Apertura “No es oratoria”</h2>
+  <p class="muted">Para la Variante B. <span class="tally"><span>0:00 – 0:27</span><span>63 palabras</span></span></p>
+  <p class="say">Si diriges un equipo, ya sabes que un curso de oratoria no te prepara para defender tu propuesta frente al directorio. Ni para el café de diez minutos antes, donde muchas veces se decide todo.</p>
   <div class="vis">Texto tachado: “CURSO DE ORATORIA”</div>
   <p class="say">Y no porque la oratoria no sirva. Es que tu problema no es hablar en público. Tiene otro nombre, y en seis minutos te lo voy a mostrar.</p>
 
+  <h2>1C · Apertura “Lo que ya te está costando”</h2>
+  <p class="muted">Para la Variante C. <span class="tally"><span>0:00 – 0:29</span><span>67 palabras</span></span></p>
+  <p class="say">Si diriges un equipo que te aprecia, pero que cuando pides algo no se mueve… o tienes tu propio negocio y tu cliente entendió la propuesta y aun así no compró… dame seis minutos.</p>
+  <div class="vis">Texto: “TE APRECIAN. PERO NO TE EJECUTAN.”</div>
+  <p class="say">Porque eso no es un problema de tu equipo ni de tu propuesta. Es algo que nadie te enseñó, y hoy ya les está costando resultados a tu área o a tu negocio.</p>
+
   <!-- ============================================================ -->
   <h2>2 · Contrato de atención</h2>
-  <p><span class="time">0:29</span> <span class="tally"><span>67 palabras · 0:27</span></span></p>
-  <p class="say">Soy Matías Yabar-Dávila. En catorce años entrené a más de dos mil quinientos profesionales en Latinoamérica.</p>
-  <p class="say">En estos seis minutos vas a ver tres cosas: cuál es el problema real que te está frenando, por qué los cursos que probaste no lo resuelven, y el método con el que mis clientes lo cierran en sesenta días. Si al final quieres lo mismo, vemos si podemos trabajar juntos.</p>
-  <p class="why">promete exactamente lo que dura y lo cumple. Con un público analítico, cumplir el contrato de tiempo es lo que compra credibilidad para el resto.</p>
+  <p><span class="time">0:30</span> <span class="tally"><span>70 palabras · 0:30</span></span></p>
+  <p class="say">Soy Matías Yabar-Dávila. En catorce años entrené a más de dos mil quinientos profesionales en América.</p>
+  <p class="say">En estos seis minutos vas a ver tres cosas: cuál es el problema real que te está frenando, por qué lo que probaste no lo resuelve, y el método con el que jefes, gerentes y dueños de negocio lo resuelven en sesenta días. Si al final quieres lo mismo, vemos si podemos trabajar juntos.</p>
+  <p class="why">promete exactamente lo que dura y lo cumple. Cumplir el contrato de tiempo es lo que compra credibilidad para el resto.</p>
 
   <!-- ============================================================ -->
   <h2>3 · El problema real</h2>
-  <p><span class="time">0:56</span> <span class="tally"><span>107 palabras · 0:43</span></span></p>
-  <p class="say">Empecemos por el problema. Estás en una reunión, sabes la respuesta… y te quedas callado. O la dices tan rápido, tan bajito, que nadie la registra. Diez minutos después un colega que sabe menos dice lo mismo. <em>Y a él sí lo escuchan.</em></p>
-  <div class="vis">Recreación: mesa de reunión, alguien en silencio, otro hablando y recibiendo asentimientos</div>
-  <p class="say">Eso tiene nombre: <em>la brecha de presencia.</em> De un lado, todo lo que sabes. Del otro, lo que los demás perciben de ti.</p>
-  <div class="vis">Gráfico: “LO QUE SABES” alto ≠ “LO QUE PERCIBEN” bajo</div>
-  <p class="say">Y esa brecha se agranda justo cuando creces. Porque hasta cierto nivel tu carrera se mide por resultados técnicos. A partir del liderazgo se mide por cómo comunicas, cómo influyes y cómo te relacionas. Cambiaron las reglas y nadie te avisó.</p>
+  <p><span class="time">1:00</span> <span class="tally"><span>182 palabras · 1:15</span></span></p>
+  <p class="say">Empecemos por el problema. Mira si alguna de estas escenas te suena.</p>
+  <p class="say">Faltan diez minutos para la reunión. Hay un café y un grupo de directores conversando. Sabes que tendrías que acercarte… y te quedas revisando el celular. Después la presentación te sale perfecta. <em>Pero buena parte ya se decidió en ese café.</em></p>
+  <div class="vis">Recreación: café antes de una reunión, un grupo conversando, una persona al margen mirando el celular</div>
+  <p class="say">Ella dirige su área. Con su equipo es clara y firme. Entra al comité, la miran cinco personas con más poder que ella, y su propuesta sale a medias. <em>Al final, la defiende otro.</em></p>
+  <div class="vis">Recreación: comité, una mujer presentando; otra persona retoma su idea y recibe los asentimientos</div>
+  <p class="say">Y con tu propio equipo: te aprecian, pero pides un cambio y a la semana todo sigue igual.</p>
+  <p class="say">Detrás de las tres escenas casi siempre está lo mismo: <em>la timidez.</em> La que creías superada, y que vuelve con más fuerza justo cuando subes de nivel.</p>
+  <p class="say">Y eso abre lo que llamamos <em>la brecha de visibilidad:</em> eres visible en resultados, pero invisible en las decisiones. Hasta cierto nivel tu carrera se mide por lo que entregas. A partir del liderazgo, por cómo comunicas, cómo influyes y cómo te relacionas. Cambiaron las reglas y nadie te avisó.</p>
+  <div class="vis">Gráfico: “VISIBLE EN RESULTADOS” ≠ “INVISIBLE EN LAS DECISIONES”</div>
 
   <!-- ============================================================ -->
   <h2>4 · Por qué lo que intentaste no funcionó</h2>
-  <p><span class="time">1:45</span> <span class="tally"><span>108 palabras · 0:43</span></span></p>
+  <p><span class="time">2:15</span> <span class="tally"><span>96 palabras · 0:40</span></span></p>
   <p class="say">¿Y por qué lo que intentaste no funcionó?</p>
-  <p class="say">Si hiciste un curso de oratoria, te enseñaron qué hacer con las manos y con la voz. Pero cuando estás frente a tu gerente general y tu cuerpo siente amenaza, <em>lo primero que se apaga es lo que memorizaste.</em></p>
-  <p class="say">Si hiciste terapia, entendiste por qué te pasa. Entender por qué te bloqueas no es lo mismo que saber qué decir el martes a las nueve.</p>
-  <p class="say">Y los libros y talleres te inspiran una semana, porque no hay práctica ni nadie que te corrija. No te dieron piezas falsas: te las dieron en el orden incorrecto y sin nadie al lado.</p>
+  <p class="say">La oratoria te prepara para el escenario, pero tu cargo se juega sobre todo fuera de él: en el café, en la pregunta incómoda, en la conversación con tu equipo.</p>
+  <p class="say">La terapia te ayuda a entender por qué te pasa. Pero entender por qué te bloqueas no es lo mismo que saber qué decir el martes a las nueve.</p>
+  <p class="say">Y los libros y talleres te inspiran una semana, porque nadie te acompaña a practicarlo. No te dieron piezas falsas: te las dieron sueltas y sin nadie al lado.</p>
 
   <!-- ============================================================ -->
-  <h2>5 · El método, en el orden correcto</h2>
-  <p><span class="time">2:30</span> <span class="tally"><span>128 palabras · 0:51</span></span></p>
-  <p class="say">El orden correcto tiene tres fases.</p>
-  <div class="vis">Diagrama que se construye: C → S → I</div>
-  <p class="say"><b>Primera: confianza y carisma.</b> Los fundamentos internos. Eliminas el miedo al juicio y descubres tu estilo natural de carisma. Porque no hay uno solo: existe el de <em>enfoque</em>, el de <em>bondad</em>, el de <em>visión</em> y el de <em>autoridad</em>. El error de casi todo introvertido es copiar el estilo del extrovertido de la oficina. Por eso se siente falso, y por eso no funciona.</p>
+  <h2>5 · El método CCI</h2>
+  <p><span class="time">2:55</span> <span class="tally"><span>98 palabras · 0:41</span></span></p>
+  <p class="say">Por eso en Maestría Social trabajamos con el método CCI: carisma, confianza e influencia.</p>
+  <div class="vis">Diagrama que se construye: CARISMA → CONFIANZA → INFLUENCIA</div>
+  <p class="say"><b>Carisma.</b> No hay un solo estilo: existe el de <em>enfoque</em>, el de <em>bondad</em>, el de <em>visión</em> y el de <em>autoridad</em>. El error más común es copiar al extrovertido de la oficina; por eso se siente falso. Trabajamos el tuyo, y con él aprendes a iniciar, sostener y cerrar conversaciones, también las informales.</p>
   <div class="vis">Las 4 tarjetas: ENFOQUE · BONDAD · VISIÓN · AUTORIDAD</div>
-  <p class="say"><b>Segunda: conversación y storytelling.</b> Cómo iniciar, sostener y cerrar conversaciones que te hacen memorable. Y cómo decir lo que piensas sin sonar agresivo ni sumiso.</p>
-  <p class="say"><b>Tercera: influencia y persuasión.</b> Negociar, convencer y presentar propuestas que tus superiores no pueden ignorar. Ahí es donde construyes lo que más vale a largo plazo: tu círculo de contactos clave.</p>
+  <p class="say"><b>Confianza.</b> Vences la timidez y el miedo al juicio, y sostienes tu seguridad frente a la alta dirección y frente a tu equipo.</p>
+  <p class="say"><b>Influencia.</b> Negociar, convencer y presentar propuestas que se aprueban.</p>
 
   <!-- ============================================================ -->
   <h2>6 · Prueba</h2>
-  <p><span class="time">3:25</span> <span class="tally"><span>52 palabras + clips · 0:40</span></span></p>
+  <p><span class="time">3:36</span> <span class="tally"><span>49 palabras + clips · 0:42</span></span></p>
   <div class="vis">Clips de 4–6 s con lower-third: nombre · cargo · resultado</div>
-  <p class="say">Esto no es teoría. Efraín pasó de inseguro y silencioso a visible e influyente. Camilo, científico de datos, hoy habla de igual a igual con sus superiores. Miguel aprendió a conectar con su directorio en dos meses.</p>
-  <p class="say">Como ellos, <em>cincuenta y dos casos documentados</em> y más de cien reseñas públicas en Trustpilot.</p>
+  <p class="say">Esto no es teoría. Iván, gerente general, fortaleció su comunicación para liderar con confianza. Evelina, directora de IT, pasó de directora técnica a líder influyente. Miguel, socio de una empresa de transporte, hoy construye relaciones de negocio más sólidas.</p>
+  <p class="say">Y como ellos, <em>más de cien reseñas públicas</em> en Trustpilot.</p>
 
   <!-- ============================================================ -->
   <h2>7 · El programa y las objeciones</h2>
-  <p><span class="time">4:05</span> <b>← aquí aparece el botón en la landing</b> <span class="tally"><span>121 palabras · 0:48</span></span></p>
-  <p class="say">¿Cómo lo hacemos? Sesenta días con un mentor propio: ocho sesiones uno a uno, seguimiento de tu progreso todos los días, sesiones grupales en vivo y una llamada final conmigo.</p>
-  <div class="vis">Lista con íconos: 8 sesiones 1 a 1 · feedback diario · grupales en vivo · llamada final</div>
-  <div class="opt">
-    <p class="say" style="margin:0">Y si aplicas lo que enseñamos y no generas resultados en los primeros sesenta días, seguimos trabajando contigo sin costo hasta que los tengas. Por escrito.</p>
-    <p class="why" style="margin-top:8px">usar la redacción exacta del contrato vigente. Si la garantía cambió, se reemplaza esta frase por los 52 casos documentados; el resto del guion no se toca.</p>
-  </div>
-  <p class="say">Y sé lo que estás pensando. <em>“No tengo tiempo”</em>: practicas en las reuniones que ya están en tu agenda, tu trabajo es el gimnasio. <em>“¿Funciona online?”</em>: los cincuenta y dos casos lo hicieron online, porque el acompañamiento tiene que estar donde ocurre el problema. <em>“Lo veo más adelante”</em>: mientras tanto, cada reunión en la que no hablas confirma cómo te ven hoy.</p>
+  <p><span class="time">4:18</span> <b>← aquí aparece el botón en la landing</b> <span class="tally"><span>139 palabras · 0:58</span></span></p>
+  <p class="say">¿Cómo lo hacemos? Dos meses con un mentor propio: ocho sesiones uno a uno, seguimiento de tu progreso todos los días y sesiones grupales en vivo. Y al cerrar, una llamada de consolidación en la que te presentamos tu <em>perfil estratégico</em>: todo lo que lograste y lo que necesitas para dar tus siguientes pasos.</p>
+  <div class="vis">Lista con íconos: 8 sesiones 1 a 1 · seguimiento diario · grupales en vivo · perfil estratégico</div>
+  <p class="say">Y si aplicas lo que trabajamos y en sesenta días no ves resultados, seguimos contigo hasta que los veas. Te lo dejamos por escrito.</p>
+  <p class="why">la garantía es el acompañamiento, no hay devolución de dinero.</p>
+  <p class="say">Y sé lo que estás pensando. <em>“No tengo tiempo”</em>: practicas en las reuniones que ya están en tu agenda. <em>“¿Funciona online?”</em>: el acompañamiento tiene que estar donde ocurre el problema, y eso es tu trabajo real. <em>“Lo veo más adelante”</em>: mientras tanto, cada reunión en la que no hablas confirma cómo te ven hoy. Y tu equipo también lo paga.</p>
 
   <!-- ============================================================ -->
   <h2>8 · Llamado a la acción</h2>
-  <p><span class="time">4:53</span> <span class="tally"><span>105 palabras · 0:42</span></span></p>
-  <p class="say">Si eres jefe, gerente, dueño de negocio o estás por asumir un cargo de liderazgo, haz clic debajo de este video y agenda tu <em>Sesión de Diagnóstico</em>. Es gratuita y es uno a uno.</p>
+  <p><span class="time">5:16</span> <span class="tally"><span>97 palabras · 0:41</span></span></p>
+  <p class="say">Si eres jefe, gerente, director o dueño de negocio, haz clic debajo de este video y agenda tu <em>Sesión de Diagnóstico</em>. Es gratuita y es uno a uno.</p>
   <div class="vis">Flecha hacia abajo + botón amarillo: “AGENDAR MI SESIÓN DE DIAGNÓSTICO”</div>
-  <p class="say">En esa sesión hacemos tres cosas: identificamos en qué situaciones te bloqueas y por qué, descubrimos cuál de los cuatro estilos de carisma es el tuyo, y armamos tu plan de sesenta días. Si tiene sentido trabajar juntos, te explico cómo. Si no, te llevas el plan igual.</p>
-  <p class="say"><em>Dentro de sesenta días vas a estar en otra reunión importante.</em> La única pregunta es cómo vas a entrar. Nos vemos ahí.</p>
+  <p class="say">En esa sesión vemos en qué momentos te frenas y por qué, qué te está costando hoy y cuáles son tus próximos pasos. Si tiene sentido trabajar juntos, te explicamos cómo. Si no, igual te llevas claridad sobre tus próximos pasos.</p>
+  <p class="say"><em>Dentro de sesenta días vas a estar en otra reunión importante.</em> Y en el café de antes. La única pregunta es cómo vas a entrar. Nos vemos ahí.</p>
   <p class="why">el cierre vuelve a la escena del minuto 1. La decisión se siente concreta y cercana, no abstracta.</p>
 
   <!-- ============================================================ -->
@@ -163,12 +172,12 @@
   <p class="muted">Va en la página de gracias. Grabación simple, a cámara, sin edición compleja. Es de lo que más mueve la asistencia a la llamada.</p>
   <p class="say">¡Felicitaciones! Acabas de dar un paso que la mayoría posterga durante años. Soy Matías, y en dos minutos te cuento cómo aprovechar tu sesión.</p>
   <p class="say">Primero: <em>confirma tu asistencia por WhatsApp</em> con el botón que está arriba de este video. Tenemos pocos espacios por semana y, si no confirmas, liberamos el tuyo.</p>
-  <p class="say">Segundo: tu especialista va a revisar tus respuestas antes de conectarse, así que llega con tres cosas pensadas. La última situación en la que sentiste que no te expresaste como querías. Qué oportunidad crees que te está costando esto hoy. Y cómo sería tu trabajo en sesenta días si estuviera resuelto.</p>
+  <p class="say">Segundo: tu especialista va a revisar tus respuestas antes de conectarse, así que llega con tres cosas pensadas. La última situación en la que sentiste que no te expresaste como querías: un comité, una conversación con tu equipo, el café antes de una reunión. Qué te está costando esto hoy. Y cómo sería tu trabajo en sesenta días si estuviera resuelto.</p>
   <p class="say">Tercero: conéctate desde una computadora, en un lugar tranquilo y con cámara. Si tomas decisiones importantes con tu pareja o un socio, invítalo.</p>
   <p class="say">Mientras tanto, más abajo hay historias de personas que estuvieron exactamente donde estás hoy. Mira dos o tres. Nos vemos en la sesión.</p>
 
   <hr style="margin:56px 0 0;border:0;border-top:1px solid var(--line)">
-  <p style="margin-top:24px"><a href="vsl-extendido.html"><b>Ver también: versión extendida de 14 minutos →</b></a><br>
+  <p style="margin-top:24px"><a href="vsl-extendido.html"><b>Ver también: versión extendida →</b></a><br>
   <span class="muted">Para tráfico templado —retargeting, lista de correo, comunidad— donde la gente ya conoce a Matías. Para tráfico frío, este de 6 minutos.</span></p>
 </div>
 </body>

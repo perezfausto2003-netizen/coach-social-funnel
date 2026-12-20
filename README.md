@@ -4,12 +4,14 @@ Prototipo navegable de la propuesta de rediseño de funnel para Coach Social.
 
 | Página | Qué es |
 |---|---|
-| `index.html` | La propuesta: diagnóstico, estrategia, plan de medición y panel de notas |
-| `variante-a.html` | Landing A — ángulo "El ascenso" |
-| `variante-b.html` | Landing B — ángulo "No es oratoria" + diagnóstico de estilo de carisma |
+| `index.html` | La propuesta (v2): qué cambió con la devolución, diagnóstico, estrategia, plan de medición |
+| `variante-a.html` | Landing A — ángulo "El ascenso" (titulares alternativos con `?h=2` a `?h=5`) |
+| `variante-b.html` | Landing B — ángulo "No es oratoria", dicho desde el cargo |
+| `variante-c.html` | Landing C — ángulo "Lo que ya te está costando" con el equipo o el negocio (`?h=2`: dueño de negocio) |
 | `agendar.html` | Agenda en 3 pasos: contacto → calificación → calendario |
 | `gracias.html` | Página de gracias, pensada para subir la asistencia a la llamada |
-| `vsl-guion.html` | Guion del VSL (2 hooks) y del video pre-llamada |
+| `vsl-guion.html` | Guion del VSL de 6 min (3 aperturas) y del video pre-llamada |
+| `vsl-extendido.html` | Guion extendido (~15 min) para tráfico templado |
 
 Sitio estático, sin build. `render.yaml` crea el static site en Render.
 

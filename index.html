@@ -106,8 +106,9 @@ section{padding-block:clamp(44px,6vw,72px);border-top:1px solid var(--rule)}
 @media (max-width:820px){.finding{grid-template-columns:30px minmax(0,1fr);gap:12px}.finding .cols{grid-template-columns:1fr}.finding .fix{margin-top:4px}}
 
 /* Prototipos */
-.protos{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,3vw,32px)}
-@media (max-width:860px){.protos{grid-template-columns:1fr}}
+.protos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2.4vw,28px)}
+@media (max-width:980px){.protos{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.protos{grid-template-columns:1fr}}
 .proto{border:1px solid var(--rule);display:flex;flex-direction:column;background:var(--bg);min-width:0}
 .proto .chrome{display:flex;align-items:center;gap:5px;padding:9px 12px;border-bottom:1px solid var(--rule);background:var(--tint)}
 .proto .chrome i{width:7px;height:7px;border-radius:50%;background:var(--rule-strong)}
@@ -159,6 +160,7 @@ table{width:100%;border-collapse:collapse;font-size:15.5px;min-width:520px}
 th,td{text-align:left;padding:14px 18px;border-bottom:1px solid var(--rule);vertical-align:top}
 th{font:600 11px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);background:var(--tint)}
 td:first-child{font-weight:600;white-space:nowrap}
+@media (max-width:640px){table{min-width:0}td:first-child{white-space:normal;width:34%}th,td{padding:12px 12px}}
 tr:last-child td{border-bottom:0}
 
 footer{border-top:1px solid var(--rule-strong);padding-block:36px 96px;color:var(--ink-2);font-size:14px}
@@ -184,49 +186,83 @@ footer p{max-width:70ch}
 <div class="sheet">
 
   <div class="cover">
-    <span class="label">Maestría Social · Septiembre 2026</span>
-    <h1>Dos caminos nuevos para convertir más llamadas.</h1>
-    <p class="lede">Matías: preparamos dos versiones completas de la landing con ángulos de venta distintos, la página para agendar, la página de gracias y el guion del VSL. Todo se puede abrir y navegar como si fuera el sitio real. Para salir a tráfico solo falta grabar el video nuevo y conectarlo a su GoHighLevel.</p>
+    <span class="label">Maestría Social · Versión 2 · Diciembre 2026</span>
+    <h1>Tres caminos nuevos para convertir más llamadas.</h1>
+    <p class="lede">Matías: esta es la versión 2, con todo lo que nos marcaron. Ahora le hablamos al cargo desde la primera línea, sumamos una tercera variante, sacamos el test como promesa de la llamada y actualizamos método, casos, oferta y glosario en todas las piezas. Arriba de todo está el resumen de qué cambió y la respuesta a sus dos preguntas.</p>
 
     <dl class="facts">
-      <div><dt>Entregables</dt><dd>7 piezas navegables</dd></div>
-      <div><dt>Ángulos</dt><dd>2 + página actual</dd></div>
-      <div><dt>Guion VSL</dt><dd>5:35 · 2 aperturas</dd></div>
-      <div><dt>Qué necesitamos</dt><dd>Su feedback</dd></div>
+      <div><dt>Entregables</dt><dd>8 piezas navegables</dd></div>
+      <div><dt>Ángulos</dt><dd>3 + página actual</dd></div>
+      <div><dt>Guion VSL</dt><dd>5:56 · 3 aperturas</dd></div>
+      <div><dt>Qué necesitamos</dt><dd>Sus comentarios</dd></div>
     </dl>
 
     <nav class="toc" aria-label="Contenido">
-      <a href="#revisar"><span class="n">01</span><span class="t">Cómo revisarlo</span><span class="d">3 pasos, 20 minutos</span></a>
-      <a href="#diagnostico"><span class="n">02</span><span class="t">Qué encontramos hoy</span><span class="d">7 hallazgos</span></a>
-      <a href="#estrategia"><span class="n">03</span><span class="t">Por qué dos ángulos</span><span class="d">Nivel de conciencia</span></a>
-      <a href="#prototipos"><span class="n">04</span><span class="t">Las dos versiones</span><span class="d">Navegables</span></a>
-      <a href="#recorrido"><span class="n">05</span><span class="t">El recorrido completo</span><span class="d">Landing → llamada</span></a>
-      <a href="#vsl"><span class="n">06</span><span class="t">El guion del VSL</span><span class="d">De 8:11 a 5:35</span></a>
-      <a href="#medicion"><span class="n">07</span><span class="t">Cómo sabremos si ganamos</span><span class="d">Criterio y métricas</span></a>
-      <a href="#siguiente"><span class="n">08</span><span class="t">Siguientes pasos</span><span class="d">Después del feedback</span></a>
+      <a href="#cambios"><span class="n">01</span><span class="t">Qué cambió con su devolución</span><span class="d">Y sus dos preguntas</span></a>
+      <a href="#revisar"><span class="n">02</span><span class="t">Cómo revisarlo</span><span class="d">3 pasos, 20 minutos</span></a>
+      <a href="#diagnostico"><span class="n">03</span><span class="t">Qué encontramos hoy</span><span class="d">7 hallazgos</span></a>
+      <a href="#estrategia"><span class="n">04</span><span class="t">Por qué tres ángulos</span><span class="d">Lo que ya les funciona</span></a>
+      <a href="#prototipos"><span class="n">05</span><span class="t">Las tres versiones</span><span class="d">Navegables</span></a>
+      <a href="#recorrido"><span class="n">06</span><span class="t">El recorrido completo</span><span class="d">Landing → llamada</span></a>
+      <a href="#vsl"><span class="n">07</span><span class="t">El guion del VSL</span><span class="d">De 8:11 a 5:56</span></a>
+      <a href="#medicion"><span class="n">08</span><span class="t">Cómo sabremos si ganamos</span><span class="d">Criterio y métricas</span></a>
+      <a href="#siguiente"><span class="n">09</span><span class="t">Siguientes pasos</span><span class="d">Después de sus comentarios</span></a>
     </nav>
   </div>
 
   <!-- 01 -->
-  <section id="revisar">
+  <section id="cambios" class="tint">
     <div class="head">
       <span class="n">01</span>
+      <div>
+        <h2>Qué cambió con su devolución</h2>
+        <p class="small">Cada punto que nos marcaron, y dónde quedó resuelto.</p>
+      </div>
+    </div>
+    <div class="body"><div>
+      <div class="tablewrap"><table>
+        <tr><th>Lo que nos marcaron</th><th>Lo que hicimos</th></tr>
+        <tr><td>A quién le hablamos</td><td>El cargo está en el titular y en los primeros 10 segundos del video. Franja superior, subtítulo, bio y texto bajo el botón hablan de jefes, gerentes, directores y dueños de negocio. Sumamos al que lleva años en su cargo y siente que se estancó.</td></tr>
+        <tr><td>Titulares de la A</td><td>La A trae sus tres titulares listos para probar, más uno para el ángulo informal. Se cambian desde el link, sin tocar la página.</td></tr>
+        <tr><td>Variante B</td><td>Mantiene la diferenciación contra la oratoria, la terapia y los cursos de liderazgo, pero ahora dicha desde el cargo: “Si diriges un equipo, ya sabes que un curso de oratoria no te prepara para defender tu propuesta frente al directorio”.</td></tr>
+        <tr><td>Tercera variante</td><td>Armamos la C sobre el costo que la persona ya está pagando: el equipo que la aprecia pero no le ejecuta, o el cliente que entendió la propuesta y no compró.</td></tr>
+        <tr><td>Test de estilo de carisma</td><td>Ya no es la promesa de la llamada en ninguna versión. Sacamos el test de la B y el botón principal de las tres va directo a la agenda. Los cuatro estilos quedan como contenido de la fase de Carisma.</td></tr>
+        <tr><td>Escenas y lenguaje</td><td>“Timidez” está en los dolores y en el bloque del problema del guion. La escena del comité la protagoniza una mujer. Sumamos escenas con el propio equipo, y el costo de esperar incluye al equipo y al negocio. “América” en lugar de “América Latina”. “Brecha de visibilidad” en lugar de “brecha de presencia”.</td></tr>
+        <tr><td>Lo informal</td><td>Lo que pasa fuera de la reunión tiene escena propia en las tres landings y en los dos guiones: los diez minutos antes del comité, el almuerzo con el cliente y entrar a un grupo que ya está conversando.</td></tr>
+        <tr><td>Casos</td><td>Primero gerentes y directores, después las cuatro mujeres que nos indicaron, después los dueños de negocio, y siguen Harold, Miguel A. de la Torre y Efraín. Salieron Camilo, Erick, Manuel, Marco, Alexis y los perfiles técnicos sin gente a cargo. Luisa salió del guion largo y Etoile se queda.</td></tr>
+        <tr><td>Datos y oferta</td><td>Sacamos el mes extra de sesiones grupales. La llamada final ya no menciona a Matías y ahora vende el perfil estratégico. La garantía va por escrito como acompañamiento, sin devolución de dinero. “Algunos” clientes negocian un ascenso, en lugar de “muchos”. El cierre del guion corto dice “igual te llevas claridad sobre tus próximos pasos”. Sumamos el 1,5 M de seguidores.</td></tr>
+        <tr><td>Método CCI</td><td>Rehicimos la sección del método en las tres landings y el bloque del método en los dos guiones con las fases Carisma, Confianza e Influencia.</td></tr>
+        <tr><td>Glosario</td><td>Lo aplicamos en todas las piezas: habilidades sociales, programa de entrenamiento con mentoría (nunca curso), mentor, coachees o clientes, tuteo, español neutro, sin anglicismos y sin “presencia ejecutiva”. Las aperturas arrancan siempre por la escena, nunca por “carisma” o “confianza”.</td></tr>
+      </table></div>
+
+      <h3 style="margin-top:36px">Sus dos preguntas</h3>
+      <ul class="bullets" style="margin-top:14px">
+        <li><b>“52 casos documentados” junto a “+2.550 profesionales”.</b> Coincidimos en que se lee como un dato erróneo, así que lo sacamos de todas las piezas. Los casos se muestran uno por uno, con cara, nombre, cargo y video, que convence más que cualquier cifra. Los números que quedan arriba son los que suman sin contradecirse: +2.550 profesionales entrenados, 1,5 M de seguidores y +100 reseñas en Trustpilot.</li>
+        <li><b>Mostrar “Programa de 60 días” tan arriba.</b> Compartimos la duda y lo sacamos del encabezado y de los titulares. Para este perfil, los 60 días suman cuando hablan de la velocidad del resultado (“en 60 días se nota”) y restan cuando se leen como el tamaño del programa, porque invitan a medir el valor por la duración. Por eso arriba decimos “entrenamiento con mentoría 1 a 1”, y los 60 días aparecen recién en el método, los casos y la garantía. Lo que vendemos del programa es el acompañamiento: sesiones 1 a 1, seguimiento diario y el perfil estratégico al cierre.</li>
+      </ul>
+    </div></div>
+  </section>
+
+  <!-- 02 -->
+  <section id="revisar">
+    <div class="head">
+      <span class="n">02</span>
       <div>
         <h2>Cómo revisarlo</h2>
         <p class="small">Tres pasos, unos veinte minutos. No hace falta que revisen nada más que esto.</p>
       </div>
     </div>
     <div class="body"><ol class="steps">
-      <li><span class="n">Paso 1</span><h3>Abran los prototipos</h3><p>Funcionan de verdad: se puede hacer el diagnóstico, avanzar por la agenda y llegar a la página de gracias.</p></li>
-      <li><span class="n">Paso 2</span><h3>Lean el guion del VSL</h3><p>Está escrito para grabar tal cual, con las dos aperturas y las notas de qué mostrar en pantalla.</p></li>
-      <li><span class="n">Paso 3</span><h3>Mándennos su feedback</h3><p>Por WhatsApp, al mismo chat por donde les llegó este link. Con que anoten la sección y qué cambiarían nos alcanza.</p></li>
+      <li><span class="n">Paso 1</span><h3>Abran los prototipos</h3><p>Funcionan de verdad: se puede avanzar por la agenda, abrir los casos y llegar a la página de gracias.</p></li>
+      <li><span class="n">Paso 2</span><h3>Lean el guion del VSL</h3><p>Está escrito para grabar tal cual, con las tres aperturas y las notas de qué mostrar en pantalla.</p></li>
+      <li><span class="n">Paso 3</span><h3>Mándennos sus comentarios</h3><p>Por WhatsApp, al mismo chat por donde les llegó este link. Con que anoten la sección y qué cambiarían nos alcanza.</p></li>
     </ol></div>
   </section>
 
-  <!-- 02 -->
+  <!-- 03 -->
   <section id="diagnostico">
     <div class="head">
-      <span class="n">02</span>
+      <span class="n">03</span>
       <div>
         <h2>Qué encontramos en la página actual</h2>
         <p class="small">Revisamos la landing con el perfil de cliente que nos pasaron y con las objeciones que escuchan en las llamadas. Estas son las oportunidades más grandes, ordenadas por impacto.</p>
@@ -238,8 +274,8 @@ footer p{max-width:70ch}
         <span class="sev">Impacto alto</span>
         <h3>No se explica qué los hace distintos</h3>
         <div class="cols">
-          <p>El método CSI no aparece en ningún lado. Como ustedes mismos señalaron, el prospecto llega creyendo que es un curso de oratoria o algo parecido a terapia, y la página no lo corrige.</p>
-          <p class="fix"><b>Lo resolvemos así.</b> Una comparación directa contra oratoria, terapia y cursos, más las tres fases del método con nombre y orden.</p>
+          <p>El método no aparece en ningún lado. Como ustedes mismos señalaron, el prospecto llega creyendo que es un curso de oratoria o algo parecido a terapia, y la página no lo corrige.</p>
+          <p class="fix"><b>Lo resolvemos así.</b> Una comparación directa contra oratoria, terapia y cursos, más las tres fases del método CCI con nombre.</p>
         </div>
       </div></article>
 
@@ -247,8 +283,8 @@ footer p{max-width:70ch}
         <span class="sev">Impacto alto</span>
         <h3>El titular podría ser de cualquier coach</h3>
         <div class="cols">
-          <p>“Desbloquea tu carisma, vence la timidez…” describe el beneficio, pero no nombra el momento que está viviendo la persona. Sin ese reconocimiento, el video no se mira.</p>
-          <p class="fix"><b>Lo resolvemos así.</b> Cada variante abre con una situación concreta: el ascenso reciente, o el choque con lo que ya intentó.</p>
+          <p>“Desbloquea tu carisma, vence la timidez…” describe el beneficio, pero no nombra el cargo ni el momento que está viviendo la persona. Sin ese reconocimiento, el video no se mira.</p>
+          <p class="fix"><b>Lo resolvemos así.</b> Cada variante abre con el cargo y una situación concreta: el ascenso, el choque con la oratoria o lo que ya le cuesta con su equipo o su negocio.</p>
         </div>
       </div></article>
 
@@ -257,7 +293,7 @@ footer p{max-width:70ch}
         <h3>Ninguna objeción está respondida antes de la llamada</h3>
         <div class="cols">
           <p>Las seis objeciones que escuchan en las llamadas —urgencia, precio, tiempo, presencial, “ya lo intenté” y garantía— llegan intactas al closer. Eso alarga llamadas y baja el cierre.</p>
-          <p class="fix"><b>Lo resolvemos así.</b> Las seis se responden en el VSL y otra vez en las preguntas frecuentes, en el orden de prioridad que nos dieron.</p>
+          <p class="fix"><b>Lo resolvemos así.</b> Se responden en el VSL y otra vez en las preguntas frecuentes, en el orden de prioridad que nos dieron.</p>
         </div>
       </div></article>
 
@@ -265,7 +301,7 @@ footer p{max-width:70ch}
         <span class="sev">Impacto alto</span>
         <h3>La cuenta regresiva juega en contra</h3>
         <div class="cols">
-          <p>Un contador de dos minutos que no corresponde a nada real. Con un público analítico y desconfiado, es de las cosas que más rápido rompen la credibilidad.</p>
+          <p>Un contador de dos minutos que no corresponde a nada real. Con un público desconfiado, es de las cosas que más rápido rompen la credibilidad.</p>
           <p class="fix"><b>Lo resolvemos así.</b> La sacamos. La urgencia viene del costo real de esperar y de los cupos de mentoría, que sí son limitados.</p>
         </div>
       </div></article>
@@ -283,8 +319,8 @@ footer p{max-width:70ch}
         <span class="sev">Impacto medio</span>
         <h3>Los testimonios no se pueden leer</h3>
         <div class="cols">
-          <p>Hoy son imágenes sueltas. Tienen 52 casos documentados: es su activo más fuerte y está subaprovechado.</p>
-          <p class="fix"><b>Lo resolvemos así.</b> Tarjetas con nombre, cargo y resultado que abren el video, y primero los perfiles técnicos, que es a quien le hablamos.</p>
+          <p>Hoy son imágenes sueltas. Tienen decenas de casos en video con nombre y cargo: es su activo más fuerte y está subaprovechado.</p>
+          <p class="fix"><b>Lo resolvemos así.</b> Tarjetas con nombre, cargo y resultado que abren el video, empezando por gerentes, directores y dueños de negocio.</p>
         </div>
       </div></article>
 
@@ -300,28 +336,30 @@ footer p{max-width:70ch}
     </div></div>
   </section>
 
-  <!-- 03 -->
-  <section id="estrategia" class="tint">
-    <div class="head">
-      <span class="n">03</span>
-      <div>
-        <h2>Por qué dos ángulos y no uno</h2>
-        <p class="small">Su prospecto sabe que tiene un problema, pero no conoce la solución: hay que educarlo. Eso se puede hacer por dos caminos muy distintos, y no hay forma de saber cuál gana sin medirlos. Por eso hicimos los dos, completos.</p>
-      </div>
-    </div>
-    <div class="body"><ul class="bullets">
-      <li><b>Variante A entra por el momento.</b> La persona recién ascendida que todavía no se siente líder. Ataca de frente la objeción número uno de ustedes: la falta de urgencia.</li>
-      <li><b>Variante B entra por el mecanismo.</b> Separa el programa de la oratoria y la terapia, y le pone nombre al problema —la brecha de presencia— antes de ofrecer nada.</li>
-      <li><b>El funnel también cambia.</b> A conserva la estructura actual, así lo que se mueva se explica por el mensaje. B suma un diagnóstico de 60 segundos que revela el estilo de carisma del visitante antes de pedirle la llamada.</li>
-    </ul></div>
-  </section>
-
   <!-- 04 -->
-  <section id="prototipos">
+  <section id="estrategia" class="tint">
     <div class="head">
       <span class="n">04</span>
       <div>
-        <h2>Las dos versiones, navegables</h2>
+        <h2>Por qué tres ángulos</h2>
+        <p class="small">Cada variante se apoya en uno de los temas que mejor les vienen rindiendo en orgánico. No hay forma de saber cuál gana en pago sin medirlos, por eso están las tres completas.</p>
+      </div>
+    </div>
+    <div class="body"><ul class="bullets">
+      <li><b>Variante A, “El ascenso”.</b> El ascenso que reactiva la timidez, que es el que hoy les funciona bien, sumando al que lleva años en su cargo y se estancó. Trae cinco titulares para probar dentro de la misma página.</li>
+      <li><b>Variante B, “No es oratoria”.</b> Entra por el tema que más clientes les trae: bloquearse frente a la alta dirección. Se diferencia de la oratoria, la terapia y los cursos de liderazgo, y le pone nombre al problema: la brecha de visibilidad.</li>
+      <li><b>Variante C, “Lo que ya te está costando”.</b> La que propusieron: el costo que la persona ya paga con su equipo o con su negocio.</li>
+      <li><b>Lo informal está en las tres.</b> Es el tema que mejor les cierra programa completo, así que tiene escena propia en todas las landings y en el video. Además, la A trae un titular construido sobre ese tema, para medirlo como entrada principal.</li>
+      <li><b>El recorrido es el mismo:</b> video, agenda y página de gracias. Así lo que se mueva se explica por el mensaje.</li>
+    </ul></div>
+  </section>
+
+  <!-- 05 -->
+  <section id="prototipos">
+    <div class="head">
+      <span class="n">05</span>
+      <div>
+        <h2>Las tres versiones, navegables</h2>
         <p class="small">Se abren en otra pestaña. Esta propuesta queda acá esperándolos.</p>
       </div>
     </div>
@@ -331,12 +369,12 @@ footer p{max-width:70ch}
           <div class="chrome"><i></i><i></i><i></i><span>Variante A</span></div>
           <div class="mock">
             <span class="k">El ascenso</span>
-            <div class="h">Te ascendieron por lo que sabes hacer.<br><em>Ahora te evalúan por cómo lo comunicas.</em></div>
+            <div class="h">Te ascendieron a jefe o gerente por lo que sabes hacer.<br><em>Ahora te evalúan por cómo lo comunicas.</em></div>
             <span class="btn">Quiero mi Sesión de Diagnóstico</span>
           </div>
           <div class="txt">
-            <p>Video, el problema, por qué fallaron oratoria y terapia, el método CSI, casos, qué incluye, para quién es y preguntas frecuentes.</p>
-            <div class="tags"><span>Tensión de identidad</span><span>Costo de esperar</span><span>Mismo funnel que hoy</span></div>
+            <p>Video, dolores, tres escenas (antes de la reunión, frente a la alta dirección y con el equipo), costo de esperar, el método CCI, casos, qué incluye y preguntas frecuentes.</p>
+            <p><b>Otros titulares:</b> <a href="variante-a.html?preview=1&h=2" target="_blank" rel="noopener">el que se estancó</a> · <a href="variante-a.html?preview=1&h=3" target="_blank" rel="noopener">frente al directorio</a> · <a href="variante-a.html?preview=1&h=4" target="_blank" rel="noopener">la propuesta la defiende otro</a> · <a href="variante-a.html?preview=1&h=5" target="_blank" rel="noopener">el café de antes</a></p>
             <a class="go" href="variante-a.html?preview=1" target="_blank" rel="noopener">Abrir Variante A →</a>
           </div>
         </article>
@@ -345,13 +383,26 @@ footer p{max-width:70ch}
           <div class="chrome"><i></i><i></i><i></i><span>Variante B</span></div>
           <div class="mock" style="background:#0F3634">
             <span class="k">No es oratoria</span>
-            <div class="h">Si eres analítico o introvertido,<br><em>un curso de oratoria no va a resolver esto.</em></div>
-            <span class="btn">Descubrir mi estilo de carisma</span>
+            <div class="h">Si diriges un equipo, ya sabes que un curso de oratoria <em>no te prepara para defender tu propuesta frente al directorio.</em></div>
+            <span class="btn">Quiero mi Sesión de Diagnóstico</span>
           </div>
           <div class="txt">
-            <p>Video, la brecha de presencia, qué NO es el programa, el método, y el diagnóstico de cinco preguntas que devuelve el estilo de carisma y qué lo está frenando.</p>
-            <div class="tags"><span>Diagnóstico interactivo</span><span>Micro-compromiso</span><span>Funnel nuevo</span></div>
+            <p>Video, la brecha de visibilidad, tres momentos que ningún curso de oratoria entrena, qué NO es el programa, el método CCI, casos y agenda directa.</p>
             <a class="go" href="variante-b.html?preview=1" target="_blank" rel="noopener">Abrir Variante B →</a>
+          </div>
+        </article>
+
+        <article class="proto">
+          <div class="chrome"><i></i><i></i><i></i><span>Variante C</span></div>
+          <div class="mock" style="background:#17302F">
+            <span class="k">Lo que ya te está costando</span>
+            <div class="h">Tu equipo te aprecia.<br><em>Pero cuando pides algo, no pasa.</em></div>
+            <span class="btn">Quiero mi Sesión de Diagnóstico</span>
+          </div>
+          <div class="txt">
+            <p>Video, lo que cuesta con el equipo y con el negocio, tres escenas, el método CCI, casos y qué incluye.</p>
+            <p><b>Otro titular:</b> <a href="variante-c.html?preview=1&h=2" target="_blank" rel="noopener">el cliente que no compró</a></p>
+            <a class="go" href="variante-c.html?preview=1" target="_blank" rel="noopener">Abrir Variante C →</a>
           </div>
         </article>
       </div>
@@ -362,10 +413,10 @@ footer p{max-width:70ch}
     </div></div>
   </section>
 
-  <!-- 05 -->
+  <!-- 06 -->
   <section id="recorrido" class="tint">
     <div class="head">
-      <span class="n">05</span>
+      <span class="n">06</span>
       <div>
         <h2>De la landing a la llamada</h2>
         <p class="small">Las tres piezas del recorrido, cada una con una función distinta.</p>
@@ -376,7 +427,7 @@ footer p{max-width:70ch}
         <div>
           <span class="n">Paso 1</span>
           <h3>Landing con el VSL</h3>
-          <p>El botón para agendar aparece cuando el video llega a la oferta, así llega gente que ya entendió la propuesta.</p>
+          <p>El botón para agendar aparece cuando el video llega al programa, así llega gente que ya entendió la propuesta.</p>
         </div>
         <div>
           <span class="n">Paso 2</span>
@@ -397,12 +448,12 @@ footer p{max-width:70ch}
     </div></div>
   </section>
 
-  <!-- 06 -->
+  <!-- 07 -->
   <section id="vsl">
     <div class="head">
-      <span class="n">06</span>
+      <span class="n">07</span>
       <div>
-        <h2>El guion del VSL: de 8:11 a 5:35</h2>
+        <h2>El guion del VSL: de 8:11 a 5:56</h2>
         <p class="small">Medimos el video que tienen hoy en la landing y transcribimos su audio para analizarlo minuto a minuto.</p>
       </div>
     </div>
@@ -421,32 +472,32 @@ footer p{max-width:70ch}
         </div>
         <div class="new">
           <div class="t">Guion nuevo</div>
-          <div class="big">5:35</div>
-          <p class="small" style="margin:8px 0 0">760 palabras a 150 por minuto: dice más, hablando más pausado.</p>
+          <div class="big">5:56</div>
+          <p class="small" style="margin:8px 0 0">801 palabras a 150 por minuto: dice más, hablando más pausado.</p>
           <ul>
-            <li>Dice a quién le habla en los primeros 15 segundos</li>
-            <li>El problema aparece en el minuto 1</li>
+            <li>Nombra el cargo en los primeros 10 segundos</li>
+            <li>El problema aparece en el minuto 1, con tres escenas</li>
             <li>Tiempo, online y urgencia resueltas antes del cierre</li>
-            <li>Dos aperturas, una por variante</li>
+            <li>Tres aperturas, una por variante</li>
           </ul>
         </div>
       </div>
 
       <ul class="bullets">
-        <li><b>Lo que conservamos.</b> Los cuatro estilos de carisma, que es el mejor momento del video actual; la garantía por contrato; los casos con nombre; y la idea de tribu, ahora dentro de la tercera fase.</li>
+        <li><b>Lo que conservamos.</b> Los cuatro estilos de carisma, ahora dentro de la fase de Carisma; la garantía como compromiso de acompañamiento; y los casos con nombre y cargo.</li>
         <li><b>El precio no se menciona.</b> Se presenta como inversión, con opciones de pago.</li>
         <li><b>Incluye el video pre-llamada</b> para la página de gracias, que es de lo que más mueve la asistencia.</li>
-        <li><b>Queda también una versión extendida</b> de 14 minutos para retargeting y comunidad, donde la gente ya conoce a Matías y tolera más minutos.</li>
+        <li><b>Queda también una versión extendida</b> de unos 15 minutos para retargeting y comunidad, donde la gente ya conoce a Matías y tolera más minutos.</li>
       </ul>
 
       <p style="margin-top:26px"><a href="vsl-guion.html" target="_blank" rel="noopener"><b>Leer el guion de 6 minutos y el análisis completo →</b></a></p>
     </div></div>
   </section>
 
-  <!-- 07 -->
+  <!-- 08 -->
   <section id="medicion" class="tint">
     <div class="head">
-      <span class="n">07</span>
+      <span class="n">08</span>
       <div>
         <h2>Cómo sabremos si ganamos</h2>
         <p class="small">Para no discutir resultados después, dejamos escrito qué miramos y cuándo se declara un ganador.</p>
@@ -455,41 +506,38 @@ footer p{max-width:70ch}
     <div class="body"><div>
       <div class="tablewrap"><table>
         <tr><th>Tema</th><th>Definición</th></tr>
-        <tr><td>Reparto de tráfico</td><td>Página actual 34% · Variante A 33% · Variante B 33%, en simultáneo y con los mismos anuncios.</td></tr>
+        <tr><td>Reparto de tráfico</td><td>Página actual 25% · Variante A 25% · Variante B 25% · Variante C 25%, en simultáneo y con los mismos anuncios.</td></tr>
         <tr><td>Métrica principal</td><td>Llamadas calificadas agendadas por cada 100 visitantes.</td></tr>
         <tr><td>Métricas de control</td><td>Asistencia a la llamada, tasa de cierre y dinero cobrado por visitante, que es la que manda al final.</td></tr>
         <tr><td>Cuándo hay ganador</td><td>Mínimo 14 días y 50 llamadas calificadas por versión. Gana si supera a la actual con 90% de confianza y el cierre no cae.</td></tr>
-        <tr><td>Después</td><td>La ganadora pasa a ser la página oficial y la siguiente prueba es entre las dos aperturas del video.</td></tr>
+        <tr><td>Después</td><td>La ganadora pasa a ser la página oficial y la siguiente prueba es entre sus titulares y las aperturas del video.</td></tr>
       </table></div>
-      <p class="small" style="margin-top:16px">Si el tráfico semanal es bajo, conviene correr primero la actual contra la A, y después la ganadora contra la B, para que los números alcancen.</p>
+      <p class="small" style="margin-top:16px">Con cuatro versiones, cada una recibe menos tráfico. Si el volumen semanal no alcanza, conviene correr primero la actual contra la A, y después la ganadora contra la B y la C.</p>
     </div></div>
   </section>
 
-  <!-- 08 -->
+  <!-- 09 -->
   <section id="siguiente">
     <div class="head">
-      <span class="n">08</span>
+      <span class="n">09</span>
       <div>
         <h2>Siguientes pasos</h2>
-        <p class="small">Qué sigue después de su feedback.</p>
+        <p class="small">Qué sigue después de sus comentarios.</p>
       </div>
     </div>
     <div class="body"><div>
       <ul class="bullets">
         <li><b>Ajustes</b> sobre lo que nos marquen en esta revisión.</li>
-        <li><b>Grabación del VSL</b> con las dos aperturas y del video pre-llamada.</li>
-        <li><b>Implementación en GoHighLevel:</b> las dos páginas, la agenda con su calendario y la página de gracias.</li>
+        <li><b>Grabación del VSL</b> con las tres aperturas y del video pre-llamada.</li>
+        <li><b>Implementación en GoHighLevel:</b> las tres páginas, la agenda con su calendario y la página de gracias.</li>
         <li><b>Medición:</b> conectamos el pixel de Meta y el analytics para leer cada paso del embudo por separado.</li>
-        <li><b>Salida a tráfico</b> con el reparto 34/33/33 y primera lectura a los 14 días.</li>
+        <li><b>Salida a tráfico</b> con el reparto acordado y primera lectura a los 14 días.</li>
       </ul>
-      <div class="callout">
-        <p><b>Un punto para conversar.</b> Su VSL actual promete garantía por contrato, pero no figura en el documento de oferta que nos pasaron. El guion nuevo la mantiene porque responde de frente una de las objeciones más fuertes: necesitamos la redacción vigente para usarla tal cual.</p>
-      </div>
 
       <div class="notice">
         <div class="t">¿Cómo nos hacen llegar sus comentarios?</div>
         <p>Por <b>WhatsApp</b>, al mismo chat por donde les llegó este link. No hace falta que sea formal: la sección, qué les gustó y qué cambiarían.</p>
-        <p>Si prefieren ir anotando mientras revisan, usen la numeración de las secciones —por ejemplo “02, hallazgo 4” o “06, el hook”— así vamos directo al punto.</p>
+        <p>Si prefieren ir anotando mientras revisan, usen la numeración de las secciones —por ejemplo “03, hallazgo 4” o “07, la apertura C”— así vamos directo al punto.</p>
       </div>
     </div></div>
   </section>
@@ -498,7 +546,7 @@ footer p{max-width:70ch}
 
 <footer><div class="sheet">
   <p><span class="wordmark" style="font-size:15px">Reflex</span></p>
-  <p>Propuesta de rediseño de funnel para Coach Social — Maestría Social. Documento de trabajo, septiembre 2026. Las páginas enlazadas son prototipos y no reemplazan al sitio en producción.</p>
+  <p>Propuesta de rediseño de funnel para Coach Social — Maestría Social. Documento de trabajo, versión 2, diciembre 2026. Las páginas enlazadas son prototipos y no reemplazan al sitio en producción.</p>
 </div></footer>
 
 <script>

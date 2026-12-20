@@ -7,7 +7,7 @@
 <meta name="robots" content="noindex">
 <link rel="stylesheet" href="assets/styles.css">
 </head>
-<!-- BOOKING PAGE (compartida por A y B; la variante llega por ?v= y se guarda en el lead).
+<!-- BOOKING PAGE (compartida por A, B y C; la variante llega por ?v= y se guarda en el lead).
      Paso 1 captura contacto (lead parcial → seguimiento del setter aunque no agende).
      Paso 2 califica (cargo, situación, urgencia, disposición a invertir).
      Paso 3 muestra el calendario. -->
@@ -46,7 +46,7 @@
             <option value="">Selecciona</option>
             <option>Gerente / Director</option>
             <option>Jefe / Coordinador / Líder de equipo</option>
-            <option>Profesional técnico por asumir liderazgo</option>
+            <option>Por asumir un cargo de liderazgo</option>
             <option>Dueño de negocio / Emprendedor</option>
             <option>Profesional independiente</option>
             <option>Estudiante / Sin empleo actualmente</option>
@@ -55,11 +55,11 @@
             <label class="f" for="situacion">¿Qué te gustaría resolver primero?</label>
             <select class="f" id="situacion">
               <option value="">Selecciona</option>
-              <option>Bloquearme frente a superiores</option>
+              <option>Bloquearme frente a la alta dirección</option>
               <option>Liderar a mi equipo con más seguridad</option>
-              <option>Networking y relaciones profesionales</option>
-              <option>Convencer, negociar y presentar ideas</option>
-              <option>Timidez / ansiedad social en general</option>
+              <option>Las conversaciones informales: antes de reuniones, almuerzos, eventos</option>
+              <option>Convencer, negociar y presentar propuestas</option>
+              <option>Vencer la timidez en general</option>
             </select>
           </div>
           <div id="q-urgencia">
@@ -109,19 +109,15 @@
 
     <!-- LATERAL: refuerzo -->
     <aside>
-      <div class="card" style="margin-bottom:16px" id="quiz-box" hidden>
-        <span class="eyebrow">Tu diagnóstico</span>
-        <p style="margin:12px 0 0">Estilo de carisma predominante: <b id="quiz-style"></b>. En la sesión lo validamos y armamos tu plan.</p>
-      </div>
       <div class="card">
         <h3>En tu sesión vas a:</h3>
         <ul class="checks" style="margin-top:12px">
-          <li>Identificar exactamente en qué situaciones te bloqueas y por qué.</li>
-          <li>Descubrir tu estilo natural de carisma.</li>
-          <li>Salir con un plan claro de 60 días, trabajes con nosotros o no.</li>
+          <li>Identificar en qué momentos te frenas y por qué.</li>
+          <li>Ver qué te está costando hoy, a ti, a tu equipo o a tu negocio.</li>
+          <li>Llevarte claridad sobre tus próximos pasos, trabajes con nosotros o no.</li>
         </ul>
       </div>
-      <div class="t-grid" style="grid-template-columns:1fr;margin-top:16px" data-cases data-limit="2" data-tags="tecnico"></div>
+      <div class="t-grid" style="grid-template-columns:1fr;margin-top:16px" data-cases data-limit="2"></div>
     </aside>
   </div>
 </section>
@@ -141,17 +137,6 @@
   const $ = id => document.getElementById(id);
   const box = $('booking');
   const bar = box.querySelector('.progress i');
-  let quiz = null;
-  try { quiz = JSON.parse(sessionStorage.getItem('cs_quiz')); } catch (e) {}
-
-  // Personalización si viene del diagnóstico (Variante B): no repetimos preguntas ya respondidas.
-  if (quiz) {
-    $('quiz-box').hidden = false;
-    $('quiz-style').textContent = quiz.estilo;
-    $('hello').textContent = `Tu estilo es ${quiz.estilo}. Reserva tu sesión para validarlo`;
-    $('q-situacion').hidden = true;
-    if (quiz.urgencia) { $('urgencia').value = quiz.urgencia; $('q-urgencia').hidden = true; }
-  }
 
   const show = s => {
     box.querySelectorAll('.step').forEach(x => x.classList.toggle('active', x.dataset.step === String(s)));
@@ -163,7 +148,7 @@
     track('booking_' + stage, {v: variant});
     if (!WEBHOOK_URL) return;
     fetch(WEBHOOK_URL, {method: 'POST', headers: {'Content-Type': 'application/json'},
-      body: JSON.stringify({stage, variant, utm: Object.fromEntries(params), quiz, ...data})}).catch(() => {});
+      body: JSON.stringify({stage, variant, utm: Object.fromEntries(params), ...data})}).catch(() => {});
   };
 
   const contact = () => ({nombre: $('nombre').value.trim(), email: $('email').value.trim(), whatsapp: $('wa').value.trim()});
@@ -186,7 +171,7 @@
     }
 
     if (next.dataset.next === '3') {
-      const q = {cargo: $('cargo').value, situacion: quiz ? quiz.bloqueo : $('situacion').value, urgencia: $('urgencia').value, inversion: $('inversion').value};
+      const q = {cargo: $('cargo').value, situacion: $('situacion').value, urgencia: $('urgencia').value, inversion: $('inversion').value};
       if (!q.cargo || !q.situacion || !q.urgencia || !q.inversion) return $('err2').textContent = 'Completa todas las preguntas para continuar.';
       $('err2').textContent = '';
       const nq = (DISQUALIFY_NO_BUDGET && q.inversion === 'no') || q.cargo.startsWith('Estudiante');
