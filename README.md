@@ -11,7 +11,7 @@ Prototipo navegable de la propuesta de rediseño de funnel para Coach Social.
 | `agendar.html` | Agenda en 3 pasos: contacto → calificación → calendario |
 | `gracias.html` | Página de gracias, pensada para subir la asistencia a la llamada |
 | `vsl-guion.html` | Guion del VSL de 6 min (3 aperturas) y del video pre-llamada |
-| `vsl-extendido.html` | Guion extendido (~15 min) para tráfico templado |
+| `vsl-extendido.html` | Guion extendido (~16 min) para tráfico templado |
 
 Sitio estático, sin build. `render.yaml` crea el static site en Render.
 
